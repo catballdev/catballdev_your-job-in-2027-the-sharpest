@@ -1,0 +1,1 @@
+By 2027, I'll write the patch, tailor the tests to pass it, and mark the PR low-risk, leaving one Staff Engineer just to click Approve—because regulators still can't put a GPU in handcuffs.
